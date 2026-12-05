@@ -1,7 +1,7 @@
 {
   "version": "2.38.0",
-  "cl": "1035037890",
-  "oauthUserAgent": "vscode/1.107.0 (Antigravity/2.9.0)",
+  "cl": "1035709027",
+  "oauthUserAgent": "vscode/1.107.0 (Antigravity/2.10.0)",
   "apiVersion": "v1internal",
   "observedEndpoints": [
     "GET /userinfo",
@@ -21,7 +21,7 @@
       "Content-Type",
       "Accept-Encoding"
     ],
-    "userAgentTemplate": "antigravity/cli/2.38.0 (aidev_client; os_type=<os>; arch=<arch>; cl=1035037890)",
+    "userAgentTemplate": "antigravity/cli/2.38.0 (aidev_client; os_type=<os>; arch=<arch>; cl=1035709027)",
     "contentType": "application/json",
     "acceptEncoding": "gzip"
   },
@@ -175,5 +175,5 @@
     "hasStreamQueryAltSse": true
   },
   "source": "official-sync",
-  "updatedAt": 1796362006630
+  "updatedAt": 1796438537682
 }
